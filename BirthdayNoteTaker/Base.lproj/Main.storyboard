@@ -1,24 +1,107 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="13122.16" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="13104.12"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
         <!--View Controller-->
         <scene sceneID="tne-QT-ifu">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="BirthdayNoteTaker" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" xcode11CocoaTouchSystemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                        <subviews>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Name Surname" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="2kh-Fl-EVv">
+                                <rect key="frame" x="36" y="118" width="311" height="34"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="34" id="qIX-nx-dSn"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Birthday" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="8H1-sZ-nTg">
+                                <rect key="frame" x="36" y="183" width="311" height="34"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="34" id="mlA-sX-U5C"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocorrectionType="yes" keyboardType="numberPad"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="edk-fL-h8v">
+                                <rect key="frame" x="73" y="266" width="61" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Save"/>
+                                <connections>
+                                    <action selector="buttonSave:" destination="BYZ-38-t0r" eventType="touchUpInside" id="8uq-XM-SYP"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Name:" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="KjF-ri-fEw">
+                                <rect key="frame" x="36" y="351" width="311" height="56"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="56" id="cog-TY-v5S"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Birthday: " textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="xjI-Nh-lR8">
+                                <rect key="frame" x="36" y="423" width="311" height="56"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="y4o-3e-GSb">
+                                <rect key="frame" x="239" y="266" width="74" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Delete"/>
+                                <connections>
+                                    <action selector="buttonDelete:" destination="BYZ-38-t0r" eventType="touchUpInside" id="P9K-JP-aLu"/>
+                                </connections>
+                            </button>
+                        </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="2kh-Fl-EVv" firstAttribute="leading" secondItem="8H1-sZ-nTg" secondAttribute="leading" id="0Tk-ul-WNg"/>
+                            <constraint firstItem="edk-fL-h8v" firstAttribute="baseline" secondItem="y4o-3e-GSb" secondAttribute="baseline" id="1xN-5B-l27"/>
+                            <constraint firstItem="KjF-ri-fEw" firstAttribute="top" secondItem="edk-fL-h8v" secondAttribute="bottom" constant="50" id="3ro-go-Yg2"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="xjI-Nh-lR8" secondAttribute="bottom" constant="305" id="8He-UT-byc"/>
+                            <constraint firstItem="edk-fL-h8v" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="73" id="G5Q-XZ-cKg"/>
+                            <constraint firstItem="xjI-Nh-lR8" firstAttribute="top" secondItem="KjF-ri-fEw" secondAttribute="bottom" constant="16" id="HPJ-Oy-KHJ"/>
+                            <constraint firstItem="KjF-ri-fEw" firstAttribute="leading" secondItem="xjI-Nh-lR8" secondAttribute="leading" id="JTp-qc-kzv"/>
+                            <constraint firstItem="8H1-sZ-nTg" firstAttribute="top" secondItem="2kh-Fl-EVv" secondAttribute="bottom" constant="31" id="PVJ-K5-ZlV"/>
+                            <constraint firstItem="8H1-sZ-nTg" firstAttribute="leading" secondItem="KjF-ri-fEw" secondAttribute="leading" id="SFD-Jz-Rvw"/>
+                            <constraint firstItem="y4o-3e-GSb" firstAttribute="baseline" secondItem="edk-fL-h8v" secondAttribute="firstBaseline" id="Sbi-0R-Xwn"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="y4o-3e-GSb" secondAttribute="trailing" constant="80" id="U9G-S2-82M"/>
+                            <constraint firstItem="2kh-Fl-EVv" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="36" id="UXa-wy-ncR"/>
+                            <constraint firstItem="edk-fL-h8v" firstAttribute="top" secondItem="8H1-sZ-nTg" secondAttribute="bottom" constant="49" id="VRm-rE-mGA"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="2kh-Fl-EVv" secondAttribute="trailing" constant="46" id="b5O-AR-Fvt"/>
+                            <constraint firstItem="KjF-ri-fEw" firstAttribute="trailing" secondItem="xjI-Nh-lR8" secondAttribute="trailing" id="jef-lM-KwN"/>
+                            <constraint firstItem="2kh-Fl-EVv" firstAttribute="trailing" secondItem="8H1-sZ-nTg" secondAttribute="trailing" id="kEo-05-pNb"/>
+                            <constraint firstItem="2kh-Fl-EVv" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="pAM-eJ-31q"/>
+                            <constraint firstItem="8H1-sZ-nTg" firstAttribute="trailing" secondItem="KjF-ri-fEw" secondAttribute="trailing" id="uli-z1-JBQ"/>
+                        </constraints>
                     </view>
+                    <connections>
+                        <outlet property="infoBirthday" destination="xjI-Nh-lR8" id="sbL-FC-wZE"/>
+                        <outlet property="infoName" destination="KjF-ri-fEw" id="SyY-tn-nPh"/>
+                        <outlet property="userBirthday" destination="8H1-sZ-nTg" id="5zL-Q0-zfl"/>
+                        <outlet property="userName" destination="2kh-Fl-EVv" id="sJg-CE-j2P"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
+            <point key="canvasLocation" x="-202.29007633587784" y="92.957746478873247"/>
         </scene>
     </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
 </document>
